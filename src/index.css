@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+body{
+  background-color: #17313E;
+  color: FBF3D5;
+}
+
+.card{
+  position: relative;
+     transition: 300ms all;
+}
+
+.card .front {
+  position: absolute;
+  transform: rotateY(90deg);      /* default: görünür */
+     transition: 300ms all;
+}
+
+
+.front.rotated {
+   transform: rotateY(0deg);       /* rotated olunca gizle */
+   transition: 300ms all;
+}
+
+.car .back{
+  transform: rotateY(90deg);
+     transition: 300ms all;
+}
+
+
+
